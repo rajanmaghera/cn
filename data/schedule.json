@@ -1,6 +1,6 @@
 {
   "source": "https://www.cntower.ca/lighting-schedule",
-  "updated": "2026-11-20T20:23:37+00:00",
+  "updated": "2026-11-26T21:34:44+00:00",
   "entries": [
     {
       "start": "2026-09-30",
@@ -907,6 +907,15 @@
       ]
     },
     {
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "description": "World AIDS Day",
+      "colour_name": "Red",
+      "colours": [
+        "red"
+      ]
+    },
+    {
       "start": "2026-12-03",
       "end": "2026-12-03",
       "description": "International Day of Persons with Disabilities (IDPWD)",
@@ -929,9 +938,10 @@
       "start": "2026-12-06",
       "end": "2026-12-06",
       "description": "National Day of Remembrance and Action on Violence Against Women",
-      "colour_name": "Red",
+      "colour_name": "Purple and White",
       "colours": [
-        "red"
+        "purple",
+        "white"
       ]
     },
     {
