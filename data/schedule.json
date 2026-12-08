@@ -1,6 +1,6 @@
 {
   "source": "https://www.cntower.ca/lighting-schedule",
-  "updated": "2026-11-26T21:34:44+00:00",
+  "updated": "2026-12-08T02:02:10+00:00",
   "entries": [
     {
       "start": "2026-09-30",
@@ -947,11 +947,27 @@
     {
       "start": "2026-12-07",
       "end": "2026-12-07",
+      "description": "In support of the Toronto Zoo’s critical conservation work on behalf of orangutans and other critically endangered species around the world",
+      "colour_name": "Orange",
+      "colours": [
+        "orange"
+      ]
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
       "description": "World Twin to Twin Transfusion Syndrome Awareness Day",
       "colour_name": "Light Blue",
       "colours": [
         "light blue"
       ]
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "description": "Dim · Anti-gun Violence Awareness – in support of the victims and families of gun violence in our communities",
+      "colour_name": "",
+      "colours": []
     },
     {
       "start": "2026-12-08",
