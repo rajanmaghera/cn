@@ -1,6 +1,6 @@
 {
   "source": "https://www.cntower.ca/lighting-schedule",
-  "updated": "2026-12-08T02:02:10+00:00",
+  "updated": "2026-12-18T22:00:37+00:00",
   "entries": [
     {
       "start": "2026-09-30",
@@ -1005,6 +1005,24 @@
       "colour_name": "Red",
       "colours": [
         "red"
+      ]
+    },
+    {
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "description": "Toronto Biennial of Art closing weekend",
+      "colour_name": "White",
+      "colours": [
+        "white"
+      ]
+    },
+    {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "description": "Toronto Biennial of Art closing weekend",
+      "colour_name": "White",
+      "colours": [
+        "white"
       ]
     },
     {
